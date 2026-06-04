@@ -1,0 +1,438 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    width: 92%;
+    margin: 20px auto;
+    padding: 18px 28px;
+    background-color: #111827;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #1f2937;
+
+    .logo {
+
+        h2 {
+            color: white;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+
+            span {
+                color: #2563eb;
+            }
+        }
+    }
+
+    .navLinks {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        a {
+            text-decoration: none;
+            color: #cbd5e1;
+            padding: 10px 18px;
+            border-radius: 8px;
+            transition: 0.2s;
+            font-size: 15px;
+        }
+
+        a:hover {
+            background-color: #1e293b;
+            color: white;
+        }
+
+        .active {
+            background-color: #2563eb;
+            color: white;
+        }
+    }
+}
+
+
+.card {
+    background-color: #111827;
+    border-radius: 18px;
+    margin-top: 20px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+    transition: 0.25s;
+    position: relative;
+
+    .imageBox {
+        width: 100%;
+        height: 240px;
+        overflow: hidden;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+        }
+
+        .category {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: rgba(17, 24, 39, 0.9);
+            color: white;
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+        }
+    }
+
+    .recipeContent {
+        padding: 20px;
+
+        h2 {
+            font-size: 22px;
+            color: white;
+            margin-bottom: 12px;
+
+            line-height: 1.4;
+        }
+
+        p {
+            color: #9ca3af;
+            line-height: 1.7;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .bottomContent {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .recipeTag {
+                color: #60a5fa;
+                font-size: 14px;
+            }
+
+            button {
+                border: none;
+                background-color: #2563eb;
+                color: white;
+                padding: 11px 18px;
+                border-radius: 10px;
+                cursor: pointer;
+                transition: 0.2s;
+            }
+
+            button:hover {
+                background-color: #1d4ed8;
+            }
+        }
+    }
+}
+
+.card:hover {
+    transform: translateY(-6px);
+
+    .imageBox {
+
+        img {
+            transform: scale(1.08);
+        }
+    }
+}
+
+.home {
+    width: 92%;
+    min-height: 80vh;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 40px;
+
+    .leftHome {
+        flex: 1;
+
+        h1 {
+            font-size: 58px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            width: 85%;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 24px;
+            border: none;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    }
+
+    .rightHome {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+    }
+}
+
+.details {
+    width: 92%;
+    margin: 40px auto;
+    display: flex;
+    gap: 40px;
+    background-color: #111827;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #1f2937;
+
+    .leftDetails {
+        flex: 1;
+
+        img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+    }
+
+    .rightDetails {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        span {
+            width: fit-content;
+            background-color: #1e3a8a;
+            color: #bfdbfe;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        p {
+            color: #94a3b8;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            max-height: 250px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        button {
+            width: fit-content;
+            padding: 14px 22px;
+            border: none;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    }
+}
+
+.recipesPage {
+    width: 92%;
+    margin: 30px auto;
+
+    .topSection {
+        margin-bottom: 30px;
+
+        .textContent {
+
+            h1 {
+                font-size: 42px;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-size: 15px;
+                margin-bottom: 25px;
+            }
+        }
+    }
+
+    .recipeCount {
+        margin-bottom: 25px;
+
+        h3 {
+            font-size: 17px;
+            font-weight: 500;
+        }
+    }
+
+    .searchBox {
+        width: 65%;
+        display: flex;
+        align-items: center;
+        background-color: #1a2332;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid #2d3748;
+
+        input {
+            flex: 1;
+            padding: 17px 20px;
+            border: none;
+            outline: none;
+            background-color: transparent;
+            color: white;
+            font-size: 15px;
+        }
+
+        input::placeholder {
+            color: #7b8794;
+        }
+
+        button {
+            padding: 17px 24px;
+            border: none;
+            background-color: #2563eb;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    }
+}
+
+@media(max-width:768px) {
+
+    *{
+        box-sizing: border-box;
+    }
+
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+
+        .navLinks {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+
+
+    .home {
+        flex-direction: column-reverse;
+        padding: 40px 0;
+
+        .leftHome {
+
+            h1 {
+                font-size: 38px;
+            }
+
+            p {
+                width: 100%;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+
+        .rightHome {
+
+            img {
+                height: 350px;
+            }
+        }
+    }
+
+
+    .details {
+        flex-direction: column;
+
+        .leftDetails {
+
+            img {
+                height: 320px;
+            }
+        }
+
+        .rightDetails {
+
+            h1 {
+                font-size: 34px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    }
+
+    .recipesPage {
+
+        .topSection {
+
+            .textContent {
+
+                h1 {
+                    font-size: 32px;
+                }
+            }
+        }
+
+        .searchBox {
+            width: 100%;
+        }
+    }
+}
